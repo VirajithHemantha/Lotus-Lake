@@ -1554,6 +1554,9 @@ html body .lbl-nav a{letter-spacing:.08em!important;font-weight:600!important}
   #hero-title{font-size:clamp(2.2rem,10.5vw,2.9rem)!important}
   #introCopy .rule{margin:8px auto 0!important;max-width:170px}
 }
+/* opening glow sits behind the names only, never over the couple's faces */
+.opening::before{top:calc(env(safe-area-inset-top,0px) + 4.5svh + 1.6em)!important;width:min(86vw,460px)!important;aspect-ratio:3/1!important;border-radius:50%!important;background:radial-gradient(ellipse,rgba(255,226,160,.18),rgba(255,190,110,.05) 50%,transparent 72%)!important}
+@media(min-width:701px){.opening::before{top:calc(9svh + 2.4em)!important}}
 </style>
 <script id="wow-js">
 (function(){
