@@ -10,7 +10,7 @@
 <title>Praneethi &amp; Megha · Wedding Invitation</title>
 <link rel="icon" href="data:,">
 <meta name="lavish-template" content="lotus-lake">
-<link rel="preload" as="image" href="./assets/kits/lotus/assets/new/ride-first.webp" fetchpriority="high">
+<link rel="preload" as="image" href="./assets/kits/lotus/assets/new/ride-first.webp?v=2" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/pinyon-script.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="./assets/fonts/cinzel.woff2" crossorigin>
 <link rel="preload" as="image" href="./assets/kits/lotus/assets/new/lake-a.webp">
@@ -344,7 +344,7 @@ body.ending #brand,body.ending .lbl-nav,body.ending #dots,body.ending #petals{op
 #film>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 #film::after{content:"";position:absolute;inset:0;background:linear-gradient(#17091ac9,transparent 36%,transparent 72%,#19081399)}
 #film video{opacity:0}
-#film.ready:not(.second) video{opacity:1}
+#film.ready:not(.second) video{opacity:var(--ride-fade,0)}
 
 @media(min-aspect-ratio:4/5){#film img{filter:blur(22px) brightness(.55);transform:scale(1.12)}#film video{object-fit:contain}}
 #passage{height:300svh} #poruwa{height:260svh}
@@ -384,7 +384,7 @@ body.ending #brand,body.ending .lbl-nav,body.ending #dots,body.ending #petals{op
 @keyframes sunsetLight{from{opacity:.15;transform:translate(-50%,-50%) scale(.65)}to{opacity:.92;transform:translate(-50%,-50%) scale(1.18)}}
 @media(min-aspect-ratio:4/5){#film #sunset{width:75dvh}}
 @media(prefers-reduced-motion:reduce){#film #sunset{transform:translate(-50%,-50%)}#sunset i{display:none}}
-</style></head>
+</style><style>@media(min-aspect-ratio:4/5){#film:not(.second)>img{object-fit:contain;filter:none;transform:none}}</style></head>
 <body>
 <header class="site-header" id="siteHeader">
   <a class="brand" href="#top" id="brand"></a>
@@ -392,7 +392,7 @@ body.ending #brand,body.ending .lbl-nav,body.ending #dots,body.ending #petals{op
 </header>
 <div class="stage" id="stage" aria-hidden="true">
   <svg width="0" height="0" style="position:absolute"><defs><g id="lot"><g fill="#f6a5c2" stroke="#e2457f" stroke-width="1.2"><path d="M0 0C-14-20-10-42 0-56 10-42 14-20 0 0Z" transform="rotate(-62)"/><path d="M0 0C-14-20-10-42 0-56 10-42 14-20 0 0Z" transform="rotate(62)"/><path d="M0 0C-14-20-10-42 0-56 10-42 14-20 0 0Z" transform="rotate(-32)"/><path d="M0 0C-14-20-10-42 0-56 10-42 14-20 0 0Z" transform="rotate(32)"/></g><path d="M0 0C-15-22-10-48 0-64 10-48 15-22 0 0Z" fill="#ffd9e6" stroke="#e2457f" stroke-width="1.2"/><circle r="8" cy="-8" fill="#f3c64a"/></g></defs></svg>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wowRipple" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.045" numOctaves="2" seed="3" result="n"><animate attributeName="baseFrequency" dur="14s" values="0.008 0.045;0.011 0.06;0.008 0.045" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter></svg><div id="goldPond"><div id="goldWater"><img src="./assets/kits/lotus/assets/new/lake-b.webp" alt="" decoding="async"><img src="./assets/kits/lotus/assets/new/lake-a.webp" alt="" decoding="async"><img src="./assets/kits/lotus/assets/new/lake-b.webp" alt="" decoding="async"></div><div class="wow-glint" aria-hidden="true"></div><div id="crossing"><svg viewBox="0 0 100 150"><defs><path id="bowWave" d="M50 1 Q11 38 15 86 T42 154 M50 1 Q89 38 85 86 T58 154"/></defs><use href="#bowWave"/><use href="#bowWave" transform="translate(-5 4) scale(1.1 1)"/></svg><div class="row-oar l" aria-hidden="true"><img src="./assets/kits/lotus/assets/oar-left.webp" alt=""><b></b></div><div class="row-oar r" aria-hidden="true"><img src="./assets/kits/lotus/assets/oar-right.webp" alt=""><b></b></div><img src="./assets/kits/lotus/assets/new/boat-couple.webp" alt="" decoding="async"></div></div><div id="film"><img src="./assets/kits/lotus/assets/new/ride-first.webp" alt="" fetchpriority="high" decoding="async"><div id="sunset"><img class="arrival" src="./assets/kits/lotus/assets/new/sunset-procession.webp" alt="" loading="lazy" decoding="async"></div><video muted playsinline preload="auto" disablepictureinpicture poster="./assets/kits/lotus/assets/new/ride-first.webp"></video></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="wowRipple" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.008 0.045" numOctaves="2" seed="3" result="n"><animate attributeName="baseFrequency" dur="14s" values="0.008 0.045;0.011 0.06;0.008 0.045" repeatCount="indefinite"/></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="14" xChannelSelector="R" yChannelSelector="G"/></filter></svg><div id="goldPond"><div id="goldWater"><img src="./assets/kits/lotus/assets/new/lake-b.webp" alt="" decoding="async"><img src="./assets/kits/lotus/assets/new/lake-a.webp" alt="" decoding="async"><img src="./assets/kits/lotus/assets/new/lake-b.webp" alt="" decoding="async"></div><div class="wow-glint" aria-hidden="true"></div><div id="crossing"><svg viewBox="0 0 100 150"><defs><path id="bowWave" d="M50 1 Q11 38 15 86 T42 154 M50 1 Q89 38 85 86 T58 154"/></defs><use href="#bowWave"/><use href="#bowWave" transform="translate(-5 4) scale(1.1 1)"/></svg><div class="row-oar l" aria-hidden="true"><img src="./assets/kits/lotus/assets/oar-left.webp" alt=""><b></b></div><div class="row-oar r" aria-hidden="true"><img src="./assets/kits/lotus/assets/oar-right.webp" alt=""><b></b></div><img src="./assets/kits/lotus/assets/new/boat-couple.webp" alt="" decoding="async"></div></div><div id="film"><img src="./assets/kits/lotus/assets/new/ride-first.webp?v=2" alt="" fetchpriority="high" decoding="async"><div id="sunset"><img class="arrival" src="./assets/kits/lotus/assets/new/sunset-procession.webp" alt="" loading="lazy" decoding="async"></div><video muted playsinline preload="auto" disablepictureinpicture poster="./assets/kits/lotus/assets/new/ride-first.webp?v=2"></video></div>
 
 <div class="world" id="world">
     <img id="bgImg" alt="" decoding="async" draggable="false">
@@ -1076,7 +1076,7 @@ function riverFilm(y,h,progress){
  crossing.style.transform="translate3d(calc(-50% + "+(Math.sin(phase*1.3)*2.3)+"vw),calc(-50% + "+offset+"svh),0) rotate("+(Math.cos(phase*1.3)*3)+"deg) scale("+size+")";
  const second=mid>0;
  const opacity=second?sstep(0,.2,mid):1-sstep(.61,.85,progress);
- cinema.style.opacity=opacity;
+ cinema.style.opacity=opacity; cinema.style.setProperty("--ride-fade",sstep(.015,.12,progress));
  cinema.style.setProperty("--approach",1+.11*sstep(0,1,mid));
  cinema.classList.toggle("second",second);
  if(opacity>0&&!second){
