@@ -1544,6 +1544,16 @@ html body .lbl-nav a{letter-spacing:.08em!important;font-weight:600!important}
 .wow-wipe{-webkit-mask:linear-gradient(90deg,#000 45%,transparent 55%) 100% 0/250% 100% no-repeat;mask:linear-gradient(90deg,#000 45%,transparent 55%) 100% 0/250% 100% no-repeat;animation:wowWipe 2.2s .4s cubic-bezier(.6,.1,.3,1) forwards,wowGlow 4.5s 2.6s ease-in-out infinite}
 @keyframes wowWipe{to{-webkit-mask-position:0 0;mask-position:0 0}}
 @media(prefers-reduced-motion:reduce){.wow-wipe{-webkit-mask:none;mask:none;animation:none}}
+
+/* phones: names smaller and higher so they sit in the sky, clear of the couple's faces */
+@media (max-width:700px){
+  .op-in{padding-top:calc(env(safe-area-inset-top,0px) + 4.5svh)!important;gap:6px}
+  #opMono{font-size:clamp(2.1rem,10vw,2.8rem)!important}
+  #top .intro-stage{padding-top:calc(env(safe-area-inset-top,0px) + 5svh)!important}
+  #hEyebrow{font-size:10px!important;letter-spacing:.36em!important;margin-bottom:2px!important}
+  #hero-title{font-size:clamp(2.2rem,10.5vw,2.9rem)!important}
+  #introCopy .rule{margin:8px auto 0!important;max-width:170px}
+}
 </style>
 <script id="wow-js">
 (function(){
@@ -1635,7 +1645,6 @@ html body .lbl-nav a{letter-spacing:.08em!important;font-weight:600!important}
     var h=$('#hero-title');if(h){h.classList.add('wow-shine','wow-wipe');amp(h)}
     var m=$('#opMono');if(m){m.classList.add('wow-shine','wow-wipe');amp(m)}
     var f=$('#thank-you .couple-h');if(f)f.classList.add('wow-shine');
-    ornament();
   }
   dress();
   /* the design redraws on language change: dress the new text again */
